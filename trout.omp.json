@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "blocks": [
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "segments": [
+        {
+          "foreground": "#ffffff",
+          "background": "#007ACC",
+          "type": "session",
+          "style": "powerline"
+        },
+        {
+          "properties": {
+            "style": "full"
+          },
+          "foreground": "#ffffff",
+          "background": "#4CAF50",
+          "type": "path",
+          "style": "powerline"
+        },
+        {
+          "properties": {
+            "branch_icon": "\ue0a0",
+            "display_stash_count": true,
+            "display_status": true,
+            "display_upstream_icon": true
+          },
+          "foreground": "#ffffff",
+          "background": "#F44336",
+          "type": "git",
+          "style": "powerline"
+        },
+        {
+          "properties": {
+            "threshold": 500
+          },
+          "foreground": "#ffffff",
+          "background": "#FF9800",
+          "type": "executiontime",
+          "style": "powerline"
+        },
+        {
+          "properties": {
+            "charged_icon": "🔌",
+            "charging_icon": "⚡",
+            "discharging_icon": "🔋",
+            "display_percentage": true
+          },
+          "foreground": "#ffffff",
+          "background": "#2196F3",
+          "type": "battery",
+          "style": "powerline"
+        },
+        {
+          "properties": {
+            "alignment": "left",
+            "symbol": "❯"
+          },
+          "foreground": "#00BCD4",
+          "type": "prompt",
+          "style": "plain"
+        }
+      ]
+    }
+  ],
+  "version": 3,
+  "final_space": true
+}
